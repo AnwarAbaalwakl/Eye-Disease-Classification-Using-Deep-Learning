@@ -1,0 +1,1 @@
+This project explores eye disease image classification using Deep Learning and PyTorch. It includes image preprocessing, dataset preparation, EfficientNet model implementation, model training, and performance evaluation using classification metrics. The project demonstrates the application of computer vision techniques to medical image classification.
